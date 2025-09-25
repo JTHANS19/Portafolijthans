@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonnathan Hernández - Diseñador Gráfico</title>
+    
+    <!-- Enlace a la hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Fuentes de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación principal -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo del diseñador -->
+            <div class="nav-logo">
+                <h2>JTHANS DESIGN</h2>
+            </div>
+            
+            <!-- Menú de navegación -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Sobre mí</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portafolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">Testimonios</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            
+            <!-- Botón hamburguesa para móviles -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de inicio (Banner principal) -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Jonnathan Hernández</h1>
+                <h2 class="hero-subtitle">Diseñador Gráfico Profesional</h2>
+                <p class="hero-description">
+                    Transformo ideas en diseños impactantes que conectan con tu audiencia. 
+                    Especializado en branding, identidad visual y diseño digital.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Ver mi trabajo</a>
+                    <a href="#contact" class="btn btn-secondary">Contáctame</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Diseño gráfico creativo" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Jonnathan Hernández</h3>
+                    <p class="about-profession">Diseñador Gráfico & Branding Specialist</p>
+                    <p class="about-description">
+                        Con más de 5 años de experiencia en el mundo del diseño gráfico, 
+                        me especializo en crear identidades visuales únicas y memorables. 
+                        Mi pasión es ayudar a las empresas a contar su historia a través 
+                        del diseño, creando conexiones auténticas con su audiencia.
+                    </p>
+                    
+                    <!-- Habilidades -->
+                    <div class="skills">
+                        <h4>Mis Habilidades</h4>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Branding & Identidad</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Diseño de Logotipos</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Ilustración Digital</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">UI/UX Design</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Foto de perfil -->
+                <div class="about-image">
+                    <img src="img/jthans.jpeg" alt="Jonnathan Hernández - Diseñador Gráfico" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Mi Portafolio</h2>
+            <p class="section-subtitle">Una selección de mis mejores trabajos</p>
+            
+            <!-- Filtros del portafolio -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="logos">Logotipos</button>
+                <button class="filter-btn" data-filter="illustration">Ilustración</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+            
+            <!-- Galería de proyectos -->
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Proyecto de Branding Corporativo">
+                        <div class="portfolio-overlay">
+                            <h3>Branding Corporativo</h3>
+                            <p>Identidad completa para empresa tecnológica</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="logos">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Diseño de Logotipo">
+                        <div class="portfolio-overlay">
+                            <h3>Logotipo Restaurante</h3>
+                            <p>Identidad visual para restaurante gourmet</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="illustration">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Ilustración Digital">
+                        <div class="portfolio-overlay">
+                            <h3>Ilustración Editorial</h3>
+                            <p>Ilustraciones para revista de moda</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="ui">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Diseño de App">
+                        <div class="portfolio-overlay">
+                            <h3>App Móvil</h3>
+                            <p>Interfaz de usuario para aplicación fintech</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Packaging Design">
+                        <div class="portfolio-overlay">
+                            <h3>Packaging Design</h3>
+                            <p>Diseño de envases para productos orgánicos</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="logos">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Logotipo Minimalista">
+                        <div class="portfolio-overlay">
+                            <h3>Logotipo Minimalista</h3>
+                            <p>Identidad para estudio de arquitectura</p>
+                            <a href="#" class="portfolio-link">Ver proyecto</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Mis Servicios</h2>
+            <p class="section-subtitle">Soluciones creativas para tu marca</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🎨</span>
+                    </div>
+                    <h3>Diseño de Logotipos</h3>
+                    <p>Creación de identidades visuales únicas y memorables que representen perfectamente tu marca.</p>
+                    <ul class="service-features">
+                        <li>3 propuestas iniciales</li>
+                        <li>Revisión ilimitada</li>
+                        <li>Archivos vectoriales</li>
+                        <li>Manual de marca</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🏢</span>
+                    </div>
+                    <h3>Branding Corporativo</h3>
+                    <p>Desarrollo completo de identidad de marca desde la conceptualización hasta la implementación.</p>
+                    <ul class="service-features">
+                        <li>Estrategia de marca</li>
+                        <li>Identidad visual completa</li>
+                        <li>Manual de marca</li>
+                        <li>Materiales corporativos</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>📱</span>
+                    </div>
+                    <h3>Diseño de Interfaces</h3>
+                    <p>Interfaces de usuario intuitivas y atractivas para aplicaciones web y móviles.</p>
+                    <ul class="service-features">
+                        <li>Wireframes y prototipos</li>
+                        <li>Diseño responsive</li>
+                        <li>Experiencia de usuario</li>
+                        <li>Desarrollo colaborativo</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🎭</span>
+                    </div>
+                    <h3>Ilustración Digital</h3>
+                    <p>Ilustraciones personalizadas para editorial, publicidad y contenido digital.</p>
+                    <ul class="service-features">
+                        <li>Estilo personalizado</li>
+                        <li>Alta resolución</li>
+                        <li>Múltiples formatos</li>
+                        <li>Revisión incluida</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen mis clientes</h2>
+            <p class="section-subtitle">Testimonios de proyectos exitosos</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Jonnathan transformó completamente la imagen de nuestra empresa. Su creatividad y profesionalismo superaron todas nuestras expectativas. El nuevo logotipo y la identidad visual han sido clave para nuestro crecimiento."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=60&q=80" alt="María González" class="author-photo">
+                        <div class="author-info">
+                            <h4>María González</h4>
+                            <span>CEO, TechStart Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Trabajar con Jonnathan fue una experiencia excepcional. Su atención al detalle y su capacidad para entender nuestra visión resultó en un diseño que amamos. Definitivamente lo recomiendo."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=60&q=80" alt="Carlos Rodríguez" class="author-photo">
+                        <div class="author-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <span>Director, Restaurante El Sabor</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"La interfaz que diseñó para nuestra app móvil es perfecta. Los usuarios la encuentran intuitiva y atractiva. Jonnathan entendió perfectamente nuestras necesidades y las materializó en un diseño excepcional."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=60&q=80" alt="Ana Martínez" class="author-photo">
+                        <div class="author-info">
+                            <h4>Ana Martínez</h4>
+                            <span>Product Manager, FinApp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Blog (Opcional) -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Blog de Diseño</h2>
+            <p class="section-subtitle">Tendencias y consejos del mundo del diseño</p>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Tendencias de diseño 2025">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">15 Enero, 2025</span>
+                        <h3>Tendencias de Diseño para 2025</h3>
+                        <p>Exploramos las tendencias más importantes que marcarán el diseño gráfico este año...</p>
+                        <a href="#" class="blog-link">Leer más</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Guía de branding">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">10 Enero, 2025</span>
+                        <h3>Guía Completa de Branding para Startups</h3>
+                        <p>Todo lo que necesitas saber para crear una identidad de marca sólida desde cero...</p>
+                        <a href="#" class="blog-link">Leer más</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Herramientas de diseño">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">5 Enero, 2025</span>
+                        <h3>Las Mejores Herramientas de Diseño 2025</h3>
+                        <p>Una revisión completa de las herramientas más efectivas para diseñadores...</p>
+                        <a href="#" class="blog-link">Leer más</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctame</h2>
+            <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>jonnathan@jthansdesign.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Ciudad de México, México</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Redes sociales -->
+                    <div class="social-links">
+                        <h4>Sígueme en redes</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-link" target="_blank">
+                                <span>📷</span>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link" target="_blank">
+                                <span>📘</span>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link" target="_blank">
+                                <span>🐦</span>
+                                <span>Twitter/X</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulario de contacto -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>JTHANS DESIGN</h3>
+                    <p>Diseño gráfico profesional que transforma ideas en realidad</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Sobre mí</a></li>
+                        <li><a href="#portfolio">Portafolio</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Redes sociales</h4>
+                    <div class="social-icons">
+                        <a href="#" target="_blank">📷 Instagram</a>
+                        <a href="#" target="_blank">📘 Facebook</a>
+                        <a href="#" target="_blank">🐦 Twitter/X</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 JTHANS DESIGN – Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
